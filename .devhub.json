@@ -1,0 +1,5 @@
+{
+  "php": "8.5",
+  "domain": "filament-smart-cep.test",
+  "database": "filament_smart_cep"
+}
