@@ -20,6 +20,8 @@ final class SmartCepService
 
         $cep = self::sanitizeCep($cep);
 
+        dd($cep);
+
         try {
             $response = Http::get('https://viacep.com.br/ws/' . $cep . '/json/')->json();
 
