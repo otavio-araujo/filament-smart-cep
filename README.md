@@ -2,7 +2,7 @@
 
 ![Basic Usage](https://raw.githubusercontent.com/otavio-araujo/filament-smart-cep/4.x/art/4x/hero.png)
 
-**Filament Smart CEP** is a plugin for **FilamentPHP v4** that validates Brazilian postal codes (CEP) and automatically fills address fields with accurate data.
+**Filament Smart CEP** is a plugin for **FilamentPHP v4 and v5** that validates Brazilian postal codes (CEP) and automatically fills address fields with accurate data.
 It uses **[ViaCEP](https://viacep.com.br/)** as the primary API, with multiple backup providers to ensure reliability and uptime.
 
 ---
@@ -17,7 +17,14 @@ It uses **[ViaCEP](https://viacep.com.br/)** as the primary API, with multiple b
 
 ## Filament Compatibility
 
-Compatible with Filament v4.
+Compatible with Filament v4 and v5.
+
+| Filament | Livewire | Laravel | PHP |
+|----------|----------|---------|-----|
+| v4       | 3        | 12 (tested) | 8.2+ |
+| v5       | 4        | 12 (tested) | 8.2+ |
+
+The plugin uses the same API on both versions, so no code changes are needed when upgrading Filament.
 
 ___
 
