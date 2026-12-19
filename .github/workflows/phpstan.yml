@@ -4,15 +4,21 @@ on: [push]
 
 jobs:
   phpstan:
-    name: phpstan
     runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        php: ['8.2', '8.3']
+
+    name: PHPStan (PHP ${{ matrix.php }})
+
     steps:
       - uses: actions/checkout@v5
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.2|8.3'
+          php-version: ${{ matrix.php }}
           coverage: none
 
       - name: Install composer dependencies
