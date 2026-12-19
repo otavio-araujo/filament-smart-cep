@@ -104,9 +104,9 @@ final class SmartCepService
                 'street' => Arr::get($responseData, 'street'),
                 'neighborhood' => Arr::get($responseData, 'neighborhood'),
                 'city' => Arr::get($responseData, 'city'),
-                'state' => Arr::get($responseData, 'state') | null,
+                'state' => Arr::get($responseData, 'state'),
                 'state_code' => Arr::get($responseData, 'uf'),
-                'ibge_code' => Arr::get($responseData, 'ibge') | null,
+                'ibge_code' => Arr::get($responseData, 'ibge'),
             ];
         }
 
